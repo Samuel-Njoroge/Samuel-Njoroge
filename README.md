@@ -36,8 +36,8 @@ I'm open to collaborating on projects that push the boundaries of data-driven in
 
 |   | Programming | Ingestion    | Data Storage   | Transformation | Orchestration & Deployment | Visualization   |
 | - | ---         | ---          | ---            | ---            | ---                        | ---             |
-|1. | Python      | Apache Kafka | Apache Iceberg | dbt            | Apache Airflow             | Apache Superset | 
-|2. | Java        | Airbyte      | Snowflake      | Apache Spark   | Kubernetes                 | Tableau         |
+|1. | Python      | Apache Kafka | Apache Iceberg | Apache Spark   | Apache Airflow             | Apache Superset | 
+|2. | Java        | Airbyte      | Snowflake      | dbt            | Kubernetes                 | Tableau         |
 |3. | Bash        | Apache Nifi  | BigQuery       | Bytewax        | Docker                     | MS Power BI     |
 |4. |             | Debezium     | PostgreSQL     | SQL            | Argo CD                    | Looker Studio   |
 |5. |             |              | Databricks     |                | Github Actions             |                 |
